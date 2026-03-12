@@ -1,35 +1,22 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
-
-function App() {
-  const [count, setCount] = useState(0)
-
+ //componente do react JS
+ // const - palavra reservada para declarar constantes
+ // App - componente ReactJs deve iniciar letra maiuscula
+ //() - passagem de parametros
+ // => seta de função anonima
+ // { } - escopo do componente jsx  
+  const App = () => {
+  // Area de programação Javascript
+  
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
+  {/* comentario na area estatica do ReactJs */}
+    aula dsa2
     </>
   )
 }
+// <> - fragmento de janela - tag html
+// export - publica componente
+// default - componente padrao do projeto
+// App - no do componente expotardo
 
-export default App
+export default App;
